@@ -28,19 +28,19 @@ La plataforma fue creada en respuesta al terremoto de Cali 2026 y actualmente cu
 
 ## Índice de Documentación
 
-| Página                                         | Descripción                                           |
-| ------------------------------------------------| -------------------------------------------------------|
-| [Stack Tecnológico](Stack-Tecnologico)         | Frontend, backend, dependencias y herramientas        |
-| [Arquitectura](Arquitectura)                   | Arquitectura general, patrones y flujo de datos       |
-| [Base de Datos](Base-de-Datos)                 | Esquema completo de la base de datos (Convex)         |
-| [Backend y API](Backend-y-API)                 | Funciones serverless, endpoints y lógica de negocio   |
-| [Funcionalidades](Funcionalidades)             | Lista completa de features públicas y de moderación   |
-| [Componentes Frontend](Componentes-Frontend)   | Descripción de cada componente React y sus relaciones |
-| [Autenticación y Roles](Autenticacion-y-Roles) | Sistema de auth, roles y permisos                     |
-| [Despliegue](Despliegue)                       | Guía de despliegue a producción                       |
-| [Configuración](Configuracion)                 | Variables de entorno y configuración                  |
-| [Guía de Desarrollo](Guia-de-Desarrollo)       | Setup local, scripts y flujo de trabajo               |
-| [Personalización](Personalizacion)             | Cómo adaptar la plataforma a otra ciudad/emergencia   |
+| Página | Descripción |
+|--------|-------------|
+| [Stack Tecnológico](Stack-Tecnologico) | Frontend, backend, dependencias y herramientas |
+| [Arquitectura](Arquitectura) | Arquitectura general, patrones y flujo de datos |
+| [Base de Datos](Base-de-Datos) | Esquema completo de la base de datos (Convex) |
+| [Backend y API](Backend-y-API) | Funciones serverless, endpoints y lógica de negocio |
+| [Funcionalidades](Funcionalidades) | Lista completa de features públicas y de moderación |
+| [Componentes Frontend](Componentes-Frontend) | Descripción de cada componente React y sus relaciones |
+| [Autenticación y Roles](Autenticacion-y-Roles) | Sistema de auth, roles y permisos |
+| [Despliegue](Despliegue) | Guía de despliegue a producción |
+| [Configuración](Configuracion) | Variables de entorno y configuración |
+| [Guía de Desarrollo](Guia-de-Desarrollo) | Setup local, scripts y flujo de trabajo |
+| [Personalización](Personalizacion) | Cómo adaptar la plataforma a otra ciudad/emergencia |
 
 ---
 
