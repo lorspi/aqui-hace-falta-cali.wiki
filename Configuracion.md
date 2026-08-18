@@ -8,9 +8,9 @@ Las variables con prefijo `VITE_` son accesibles en el código del frontend (se 
 
 | Variable | Requerida | Descripción | Ejemplo |
 |----------|-----------|-------------|---------|
-| `VITE_CONVEX_URL` | ✅ | URL del deployment de Convex | `https://dusty-panda-452.convex.cloud` |
-| `VITE_TURNSTILE_SITE_KEY` | ✅ | Site key de Cloudflare Turnstile | `0x4AAAAAAEOCcBqWZGwp7t7O` |
-| `VITE_CLARITY_ID` | ❌ | ID de Microsoft Clarity (analytics) | `y0xrogvmru` |
+| `VITE_CONVEX_URL` | ✅ | URL del deployment de Convex | `https://tu-deployment.convex.cloud` |
+| `VITE_TURNSTILE_SITE_KEY` | ✅ | Site key de Cloudflare Turnstile | `tu-site-key` |
+| `VITE_CLARITY_ID` | ❌ | ID de Microsoft Clarity (analytics) | `tu-clarity-id` |
 | `VITE_ALLOWED_HOSTS` | ❌ | Hosts permitidos en el dev server (CSV) | `mi-dominio.com,otro.com` |
 
 ### Backend (Convex Environment Variables)

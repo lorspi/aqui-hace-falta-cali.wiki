@@ -13,7 +13,7 @@
 ┌──────────────────────────────────────────────┐
 │              Convex Cloud                     │
 │  (funciones serverless + base de datos)      │
-│  URL: https://dusty-panda-452.convex.cloud   │
+│  URL: https://tu-deployment.convex.cloud      │
 └──────────────────────────────────────────────┘
 ```
 
@@ -124,7 +124,7 @@ El frontend es una SPA estática — puede desplegarse en cualquier hosting:
 
 ### Producción
 
-- Backend: `https://dusty-panda-452.convex.cloud`
+- Backend: URL del deployment de Convex (configurada en `.env.production`)
 - Frontend: `https://aqui-hace-falta.web.app`
 - Turnstile: Key de producción real
 
